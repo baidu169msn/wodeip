@@ -22,15 +22,12 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 加拿大 (Canada) 03
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 149.22.95.183
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 加拿大 (Canada) 04
   type: vmess
   server: 23.162.200.198
@@ -63,7 +60,7 @@ proxies:
   skip-cert-verify: true
 - name: 加拿大 (Canada) 07
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -142,12 +139,15 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 加拿大 (Canada) 15
-  type: ss
-  server: 149.22.95.183
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 加拿大 (Canada) 16
   type: vmess
   server: 134.195.196.211
@@ -160,7 +160,7 @@ proxies:
   skip-cert-verify: true
 - name: 加拿大 (Canada) 17
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -170,7 +170,7 @@ proxies:
   skip-cert-verify: true
 - name: 加拿大 (Canada) 18
   type: vmess
-  server: 23.162.200.198
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -180,7 +180,7 @@ proxies:
   skip-cert-verify: true
 - name: 加拿大 (Canada) 19
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -220,7 +220,7 @@ proxies:
   skip-cert-verify: true
 - name: 加拿大 (Canada) 23
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -250,7 +250,7 @@ proxies:
   skip-cert-verify: true
 - name: 加拿大 (Canada) 26
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -260,7 +260,7 @@ proxies:
   skip-cert-verify: true
 - name: 加拿大 (Canada) 27
   type: vmess
-  server: 23.162.200.198
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -279,6 +279,36 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 加拿大 (Canada) 29
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 加拿大 (Canada) 30
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 加拿大 (Canada) 31
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 加拿大 (Canada) 32
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -322,6 +352,9 @@ proxy-groups:
   - 加拿大 (Canada) 27
   - 加拿大 (Canada) 28
   - 加拿大 (Canada) 29
+  - 加拿大 (Canada) 30
+  - 加拿大 (Canada) 31
+  - 加拿大 (Canada) 32
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -356,5 +389,8 @@ proxy-groups:
   - 加拿大 (Canada) 27
   - 加拿大 (Canada) 28
   - 加拿大 (Canada) 29
+  - 加拿大 (Canada) 30
+  - 加拿大 (Canada) 31
+  - 加拿大 (Canada) 32
 rules:
 - MATCH,PROXIES
