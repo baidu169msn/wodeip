@@ -15,7 +15,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: edge
 - name: 西班牙 (Spain) 02
   type: vless
   server: 212.227.235.66
@@ -27,16 +27,14 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 西班牙 (Spain) 03
-  type: vless
-  server: 85.90.217.42
+  type: ss
+  server: 108.181.121.178
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 85.90.217.42
 proxy-groups:
 - name: PROXIES
   type: select

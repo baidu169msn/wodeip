@@ -7,17 +7,20 @@ proxies:
 - name: BY 01
   type: vless
   server: 178.172.227.124
-  port: 14430
+  port: 10443
   uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
   udp: true
   tls: false
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 178.172.227.124
 - name: BY 02
+  type: vless
+  server: 178.172.227.124
+  port: 10443
+  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: BY 03
   type: vless
   server: 178.172.227.124
   port: 10443
@@ -32,6 +35,7 @@ proxy-groups:
   - AUTO
   - BY 01
   - BY 02
+  - BY 03
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -39,5 +43,6 @@ proxy-groups:
   proxies:
   - BY 01
   - BY 02
+  - BY 03
 rules:
 - MATCH,PROXIES
