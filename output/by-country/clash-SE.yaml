@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: SE 01
   type: vmess
-  server: 62.93.166.184
+  server: 138.199.55.230
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,17 +15,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: SE 02
+  type: vless
+  server: 6d0d3ct.se1.h1clayd.click
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se1.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - SE 01
+  - SE 02
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - SE 01
+  - SE 02
 rules:
 - MATCH,PROXIES
