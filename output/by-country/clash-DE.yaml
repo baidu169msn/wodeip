@@ -6,6 +6,34 @@ log-level: info
 proxies:
 - name: 德国 (Germany) 01
   type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 德国 (Germany) 02
+  type: vless
+  server: 91.107.185.86
+  port: 16893
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+  servername: play.google.com
+  client-fingerprint: chrome
+- name: 德国 (Germany) 03
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 德国 (Germany) 04
+  type: vless
   server: 91.107.185.86
   port: 16893
   uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
@@ -16,66 +44,36 @@ proxies:
     public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
   servername: play.google.com
   client-fingerprint: edge
-- name: 德国 (Germany) 02
-  type: ss
-  server: 5.61.37.19
-  port: 23272
-  cipher: chacha20-ietf-poly1305
-  password: sEGndYhnZ6RdJhJeXqeWuw
-  udp: true
-- name: 德国 (Germany) 03
-  type: ss
-  server: 136.176.66.193
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-  udp: true
-- name: 德国 (Germany) 04
-  type: ss
-  server: 18.171.135.30
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
 - name: 德国 (Germany) 05
-  type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 德国 (Germany) 06
   type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 德国 (Germany) 07
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  server: 91.107.185.86
+  port: 16893
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 德国 (Germany) 08
-  type: ss
-  server: 63.177.252.242
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+  servername: play.google.com
+  client-fingerprint: safari
+- name: 德国 (Germany) 06
+  type: vless
+  server: 91.107.185.86
+  port: 16893
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
   udp: true
-- name: 德国 (Germany) 09
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+  servername: play.google.com
+  client-fingerprint: firefox
+- name: 德国 (Germany) 07
   type: ss
-  server: 47.254.175.2
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  server: 185.226.172.8
+  port: 8008
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -89,8 +87,6 @@ proxy-groups:
   - 德国 (Germany) 05
   - 德国 (Germany) 06
   - 德国 (Germany) 07
-  - 德国 (Germany) 08
-  - 德国 (Germany) 09
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -103,7 +99,5 @@ proxy-groups:
   - 德国 (Germany) 05
   - 德国 (Germany) 06
   - 德国 (Germany) 07
-  - 德国 (Germany) 08
-  - 德国 (Germany) 09
 rules:
 - MATCH,PROXIES
