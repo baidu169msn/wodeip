@@ -5,27 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 法国 (France) 01
-  type: vless
-  server: 45.80.215.8
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kuruish.org
-- name: 法国 (France) 02
   type: ss
-  server: 38.109.228.110
+  server: 167.17.64.175
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 法国 (France) 02
+  type: ss
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
 - name: 法国 (France) 03
   type: ss
-  server: 62.210.101.87
-  port: 19327
-  cipher: aes-128-gcm
-  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 法国 (France) 04
   type: ss
@@ -35,6 +33,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 法国 (France) 05
+  type: ss
+  server: 62.210.101.87
+  port: 19327
+  cipher: aes-128-gcm
+  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
+  udp: true
+- name: 法国 (France) 06
   type: ss
   server: 167.17.64.27
   port: 19999
@@ -51,6 +56,7 @@ proxy-groups:
   - 法国 (France) 03
   - 法国 (France) 04
   - 法国 (France) 05
+  - 法国 (France) 06
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,5 +67,6 @@ proxy-groups:
   - 法国 (France) 03
   - 法国 (France) 04
   - 法国 (France) 05
+  - 法国 (France) 06
 rules:
 - MATCH,PROXIES
