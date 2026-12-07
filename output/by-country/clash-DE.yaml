@@ -5,24 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 德国 (Germany) 01
-  type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  type: ss
+  server: 107.151.141.5
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 德国 (Germany) 02
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: leviko-de7001.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 德国 (Germany) 03
   type: ss
   server: 185.176.204.18
@@ -31,13 +26,29 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 德国 (Germany) 04
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 德国 (Germany) 05
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 德国 (Germany) 06
   type: ss
-  server: 107.151.141.97
+  server: 34.244.173.48
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: 德国 (Germany) 05
+- name: 德国 (Germany) 07
   type: vmess
   server: 193.108.117.61
   port: 1270
@@ -48,54 +59,48 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 德国 (Germany) 06
-  type: ss
-  server: 54.171.135.129
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 德国 (Germany) 07
-  type: ss
-  server: 18.171.135.137
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
 - name: 德国 (Germany) 08
-  type: ss
-  server: 54.75.77.67
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
   udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 德国 (Germany) 09
   type: ss
-  server: 3.72.1.172
+  server: 8.211.63.223
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
 - name: 德国 (Germany) 10
   type: ss
-  server: 18.132.41.122
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 德国 (Germany) 11
-  type: ss
-  server: 107.151.141.157
+  server: 89.127.4.118
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
-- name: 德国 (Germany) 12
+- name: 德国 (Germany) 11
   type: ss
-  server: 47.245.174.67
+  server: 18.170.97.53
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 德国 (Germany) 12
+  type: ss
+  server: 34.245.79.222
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 德国 (Germany) 13
+  type: ss
+  server: 18.132.41.122
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -114,6 +119,7 @@ proxy-groups:
   - 德国 (Germany) 10
   - 德国 (Germany) 11
   - 德国 (Germany) 12
+  - 德国 (Germany) 13
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,5 +137,6 @@ proxy-groups:
   - 德国 (Germany) 10
   - 德国 (Germany) 11
   - 德国 (Germany) 12
+  - 德国 (Germany) 13
 rules:
 - MATCH,PROXIES
