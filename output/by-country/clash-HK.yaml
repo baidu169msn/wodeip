@@ -21,9 +21,9 @@ proxies:
       Host: ''
 - name: 中国香港 (Hong Kong) 02
   type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  port: 666
+  uuid: rootface
   alterId: 0
   cipher: auto
   udp: true
@@ -31,25 +31,10 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /tg@rootface
     headers:
       Host: ''
 - name: 中国香港 (Hong Kong) 03
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 中国香港 (Hong Kong) 04
   type: vless
   server: 91.199.84.134
   port: 443
@@ -58,21 +43,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: speedtest.net
-- name: 中国香港 (Hong Kong) 05
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,8 +51,6 @@ proxy-groups:
   - 中国香港 (Hong Kong) 01
   - 中国香港 (Hong Kong) 02
   - 中国香港 (Hong Kong) 03
-  - 中国香港 (Hong Kong) 04
-  - 中国香港 (Hong Kong) 05
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,7 +59,5 @@ proxy-groups:
   - 中国香港 (Hong Kong) 01
   - 中国香港 (Hong Kong) 02
   - 中国香港 (Hong Kong) 03
-  - 中国香港 (Hong Kong) 04
-  - 中国香港 (Hong Kong) 05
 rules:
 - MATCH,PROXIES
