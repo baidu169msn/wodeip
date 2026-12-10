@@ -13,10 +13,12 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 德国 (Germany) 02
-  type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  type: vmess
+  server: 62.60.217.179
+  port: 8889
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
@@ -29,17 +31,17 @@ proxies:
   udp: true
 - name: 德国 (Germany) 04
   type: ss
-  server: leviko-de0601.shopingggg.ir
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 德国 (Germany) 05
-  type: ss
   server: 193.108.116.98
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 德国 (Germany) 05
+  type: ss
+  server: leviko-de8881.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
   udp: true
 - name: 德国 (Germany) 06
   type: vmess
@@ -53,70 +55,79 @@ proxies:
   skip-cert-verify: true
 - name: 德国 (Germany) 07
   type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 德国 (Germany) 08
-  type: ss
-  server: 15.224.220.131
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 德国 (Germany) 09
-  type: vmess
   server: 62.60.217.179
-  port: 7777
+  port: 8889
   uuid: 27848739-7e62-4138-9fd3-938a63964b6b
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
-    headers:
-      Host: ''
-- name: 德国 (Germany) 10
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 德国 (Germany) 11
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kuruish.org
-- name: 德国 (Germany) 12
+- name: 德国 (Germany) 08
   type: ss
-  server: 15.237.216.112
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 德国 (Germany) 09
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 德国 (Germany) 10
+  type: ss
+  server: 8.220.81.25
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 德国 (Germany) 11
+  type: ss
+  server: 35.180.210.22
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: 德国 (Germany) 13
+- name: 德国 (Germany) 12
   type: ss
-  server: 34.244.172.79
+  server: 34.245.102.218
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 德国 (Germany) 13
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 德国 (Germany) 14
+  type: vless
+  server: 194.238.79.149
+  port: 443
+  uuid: bb48557d-6406-4b2a-b371-86876221eee6
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 德国 (Germany) 15
+  type: ss
+  server: 13.38.64.168
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 德国 (Germany) 16
+  type: ss
+  server: 13.36.234.143
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -136,6 +147,9 @@ proxy-groups:
   - 德国 (Germany) 11
   - 德国 (Germany) 12
   - 德国 (Germany) 13
+  - 德国 (Germany) 14
+  - 德国 (Germany) 15
+  - 德国 (Germany) 16
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -154,5 +168,8 @@ proxy-groups:
   - 德国 (Germany) 11
   - 德国 (Germany) 12
   - 德国 (Germany) 13
+  - 德国 (Germany) 14
+  - 德国 (Germany) 15
+  - 德国 (Germany) 16
 rules:
 - MATCH,PROXIES
