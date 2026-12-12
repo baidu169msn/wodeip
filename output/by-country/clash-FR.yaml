@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 法国 (France) 01
-  type: vless
-  server: 152.228.162.19
-  port: 80
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 152.228.162.19
-- name: 法国 (France) 02
   type: vmess
   server: 46.105.222.153
   port: 1270
@@ -28,42 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 法国 (France) 03
-  type: vless
-  server: 152.228.162.19
-  port: 80
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 152.228.162.19
-- name: 法国 (France) 04
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 法国 (France) 05
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 法国 (France) 06
+- name: 法国 (France) 02
   type: vmess
   server: 46.105.222.155
   port: 1270
@@ -74,7 +26,265 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 法国 (France) 03
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 04
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: 法国 (France) 05
+  type: vmess
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 06
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 法国 (France) 07
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+- name: 法国 (France) 08
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 法国 (France) 09
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 法国 (France) 10
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: 法国 (France) 11
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: ios
+- name: 法国 (France) 12
+  type: vmess
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 13
+  type: vmess
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 14
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 15
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 法国 (France) 16
+  type: ss
+  server: leviko-fr4843.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: 法国 (France) 17
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 18
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: 法国 (France) 19
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 20
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: 法国 (France) 21
+  type: vmess
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 22
+  type: vmess
+  server: 23.162.152.127
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 法国 (France) 23
+  type: vmess
+  server: 91.134.35.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 24
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 法国 (France) 25
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: 法国 (France) 26
   type: vmess
   server: 46.105.222.153
   port: 1270
@@ -85,18 +295,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 法国 (France) 08
-  type: vless
-  server: 54.37.136.194
-  port: 2053
-  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
-  servername: www.apple.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -110,6 +308,24 @@ proxy-groups:
   - 法国 (France) 06
   - 法国 (France) 07
   - 法国 (France) 08
+  - 法国 (France) 09
+  - 法国 (France) 10
+  - 法国 (France) 11
+  - 法国 (France) 12
+  - 法国 (France) 13
+  - 法国 (France) 14
+  - 法国 (France) 15
+  - 法国 (France) 16
+  - 法国 (France) 17
+  - 法国 (France) 18
+  - 法国 (France) 19
+  - 法国 (France) 20
+  - 法国 (France) 21
+  - 法国 (France) 22
+  - 法国 (France) 23
+  - 法国 (France) 24
+  - 法国 (France) 25
+  - 法国 (France) 26
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -123,5 +339,23 @@ proxy-groups:
   - 法国 (France) 06
   - 法国 (France) 07
   - 法国 (France) 08
+  - 法国 (France) 09
+  - 法国 (France) 10
+  - 法国 (France) 11
+  - 法国 (France) 12
+  - 法国 (France) 13
+  - 法国 (France) 14
+  - 法国 (France) 15
+  - 法国 (France) 16
+  - 法国 (France) 17
+  - 法国 (France) 18
+  - 法国 (France) 19
+  - 法国 (France) 20
+  - 法国 (France) 21
+  - 法国 (France) 22
+  - 法国 (France) 23
+  - 法国 (France) 24
+  - 法国 (France) 25
+  - 法国 (France) 26
 rules:
 - MATCH,PROXIES

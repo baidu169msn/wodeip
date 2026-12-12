@@ -4,31 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 俄罗斯 (Russia) 01
+- name: LK 01
   type: vless
-  server: xinnusvpn.duckdns.org
-  port: 8443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  server: 172.64.154.211
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xinnusvpn.duckdns.org
   network: ws
   ws-opts:
-    path: /wsnl
+    path: /
     headers:
-      Host: xinnusvpn.duckdns.org
+      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 俄罗斯 (Russia) 01
+  - LK 01
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 俄罗斯 (Russia) 01
+  - LK 01
 rules:
 - MATCH,PROXIES

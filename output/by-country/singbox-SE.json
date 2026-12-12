@@ -6,14 +6,38 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "SE 01"
+        "SE 01",
+        "SE 02",
+        "SE 03",
+        "SE 04",
+        "SE 05",
+        "SE 06",
+        "SE 07",
+        "SE 08",
+        "SE 09",
+        "SE 10",
+        "SE 11",
+        "SE 12",
+        "SE 13"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "SE 01"
+        "SE 01",
+        "SE 02",
+        "SE 03",
+        "SE 04",
+        "SE 05",
+        "SE 06",
+        "SE 07",
+        "SE 08",
+        "SE 09",
+        "SE 10",
+        "SE 11",
+        "SE 12",
+        "SE 13"
       ],
       "url": "https://www.google.com/generate_204"
     },
