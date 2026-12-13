@@ -5,35 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 荷兰 (Netherlands) 01
-  type: vmess
-  server: 188.166.81.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 荷兰 (Netherlands) 02
   type: ss
-  server: 82.38.31.205
+  server: 82.38.31.179
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 荷兰 (Netherlands) 03
-  type: vmess
-  server: 188.166.81.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 荷兰 (Netherlands) 04
+- name: 荷兰 (Netherlands) 02
   type: vmess
   server: 188.166.81.135
   port: 1270
@@ -44,100 +22,118 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 荷兰 (Netherlands) 05
+- name: 荷兰 (Netherlands) 03
   type: ss
-  server: 82.38.31.194
+  server: 82.38.31.214
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 荷兰 (Netherlands) 06
+- name: 荷兰 (Netherlands) 04
   type: ss
-  server: 193.29.139.234
+  server: 193.29.139.198
   port: 8080
   cipher: chacha20-ietf-poly1305
-  password: 4a2rfixophdjffa8KVA4Aa
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
+- name: 荷兰 (Netherlands) 05
+  type: vless
+  server: ridge79.nookandladle.xyz
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ridge79.nookandladle.xyz
+  network: ws
+  ws-opts:
+    path: /api/ridge/r79-nl
+    headers:
+      Host: ridge79.nookandladle.xyz
+- name: 荷兰 (Netherlands) 06
+  type: vless
+  server: ridge79.nookandladle.xyz
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ridge79.nookandladle.xyz
+  network: ws
+  ws-opts:
+    path: /api/ridge/r79-nl
+    headers:
+      Host: ridge79.nookandladle.xyz
 - name: 荷兰 (Netherlands) 07
-  type: vmess
-  server: 188.166.81.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 46.8.103.211
+  port: 21297
+  uuid: 52dd1ff8-85c8-4a0c-ab5c-9801236a0006
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
 - name: 荷兰 (Netherlands) 08
-  type: vmess
-  server: 209.38.42.238
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 168.113.137.79
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: ridge79.nookandladle.xyz
+  network: ws
+  ws-opts:
+    path: /api/ridge/r79-nl
+    headers:
+      Host: 168.113.137.79
 - name: 荷兰 (Netherlands) 09
   type: ss
-  server: 82.38.31.162
-  port: 443
+  server: 178.83.185.156
+  port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
 - name: 荷兰 (Netherlands) 10
   type: ss
-  server: 5.8.34.93
-  port: 8444
-  cipher: 2022-blake3-aes-256-gcm
-  password: YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:zkJ4MetGKP2DFtb3JQwnP3+Oukp+qbba2asY98I+XRk=
+  server: 82.38.31.202
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - name: 荷兰 (Netherlands) 11
-  type: vless
-  server: 79.182.72.1
-  port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  type: ss
+  server: 82.38.31.199
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: firefox
 - name: 荷兰 (Netherlands) 12
   type: ss
-  server: 82.38.31.39
+  server: 82.38.31.183
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 荷兰 (Netherlands) 13
+  type: ss
+  server: 82.38.31.49
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 荷兰 (Netherlands) 13
-  type: vmess
-  server: 209.38.42.238
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 荷兰 (Netherlands) 14
   type: vmess
-  server: 209.38.42.238
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 85.192.29.144
+  port: 660
+  uuid: 964f011f-8eb3-47bb-b1e2-ee0b26b68684
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 荷兰 (Netherlands) 15
   type: vmess
-  server: 209.38.42.238
+  server: 188.166.81.135
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -147,6 +143,48 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 荷兰 (Netherlands) 16
+  type: ss
+  server: 85.192.29.144
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: PKpXn26SURZt4GPRiHZZii_hqtBtPBl0
+  udp: true
+- name: 荷兰 (Netherlands) 17
+  type: ss
+  server: 82.38.31.185
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 荷兰 (Netherlands) 18
+  type: ss
+  server: 82.38.31.61
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 荷兰 (Netherlands) 19
+  type: ss
+  server: 82.38.31.213
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 荷兰 (Netherlands) 20
+  type: ss
+  server: 82.38.31.212
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 荷兰 (Netherlands) 21
+  type: ss
+  server: 82.38.31.180
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 荷兰 (Netherlands) 22
   type: vmess
   server: 209.38.42.238
   port: 1270
@@ -157,35 +195,115 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 荷兰 (Netherlands) 17
+- name: 荷兰 (Netherlands) 23
   type: ss
-  server: 82.38.31.220
+  server: 193.29.139.234
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: 4a2rfixophdjffa8KVA4Aa
+  udp: true
+- name: 荷兰 (Netherlands) 24
+  type: ss
+  server: 82.38.31.204
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 荷兰 (Netherlands) 18
+- name: 荷兰 (Netherlands) 25
+  type: ss
+  server: 82.38.31.157
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 荷兰 (Netherlands) 26
   type: ss
   server: 82.38.31.218
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 荷兰 (Netherlands) 19
+- name: 荷兰 (Netherlands) 27
   type: ss
-  server: 82.38.31.179
+  server: 82.38.31.48
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 荷兰 (Netherlands) 28
+  type: vmess
+  server: 85.192.29.144
+  port: 660
+  uuid: 964f011f-8eb3-47bb-b1e2-ee0b26b68684
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 荷兰 (Netherlands) 29
+  type: ss
+  server: 82.38.31.193
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 荷兰 (Netherlands) 20
+- name: 荷兰 (Netherlands) 30
   type: ss
-  server: 82.38.31.216
+  server: 82.38.31.66
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 荷兰 (Netherlands) 31
+  type: vless
+  server: 168.113.137.79
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ridge79.nookandladle.xyz
+  network: ws
+  ws-opts:
+    path: /api/ridge/r79-nl
+    headers:
+      Host: ridge79.nookandladle.xyz
+- name: 荷兰 (Netherlands) 32
+  type: ss
+  server: 193.29.139.168
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  udp: true
+- name: 荷兰 (Netherlands) 33
+  type: ss
+  server: 82.38.31.195
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 荷兰 (Netherlands) 21
+- name: 荷兰 (Netherlands) 34
+  type: ss
+  server: 82.38.31.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 荷兰 (Netherlands) 35
+  type: ss
+  server: 82.38.31.165
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 荷兰 (Netherlands) 36
+  type: ss
+  server: 82.38.31.35
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 荷兰 (Netherlands) 37
   type: vless
   server: 79.182.72.1
   port: 443
@@ -197,123 +315,30 @@ proxies:
     public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
   servername: 4d4f0et.ee5.safetunn.shop
   client-fingerprint: chrome
-- name: 荷兰 (Netherlands) 22
-  type: ss
-  server: 82.38.31.193
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 23
-  type: ss
-  server: 82.38.31.206
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 24
-  type: ss
-  server: 82.38.31.207
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 25
-  type: ss
-  server: 82.38.31.186
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 26
-  type: vmess
-  server: 209.38.42.238
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 荷兰 (Netherlands) 27
+- name: 荷兰 (Netherlands) 38
   type: vless
-  server: 84.75.64.231
+  server: 79.182.72.1
   port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-  servername: 55661dt.nl26.hopnode.icu
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+  servername: 4d4f0et.ee5.safetunn.shop
   client-fingerprint: firefox
-- name: 荷兰 (Netherlands) 28
-  type: ss
-  server: 82.38.31.66
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 29
-  type: ss
-  server: 193.29.139.235
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 30
-  type: ss
-  server: 82.38.31.195
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 31
+- name: 荷兰 (Netherlands) 39
   type: vless
-  server: 196.242.10.27
+  server: 79.182.72.1
   port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-  servername: 8d3887t.nl25.h1clayd.shop
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+  servername: 4d4f0et.ee5.safetunn.shop
   client-fingerprint: chrome
-- name: 荷兰 (Netherlands) 32
-  type: vless
-  server: 51.15.16.68
-  port: 2053
-  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 荷兰 (Netherlands) 33
-  type: ss
-  server: 82.38.31.192
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 34
-  type: ss
-  server: 82.38.31.213
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 35
-  type: ss
-  server: 82.38.31.199
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -354,6 +379,10 @@ proxy-groups:
   - 荷兰 (Netherlands) 33
   - 荷兰 (Netherlands) 34
   - 荷兰 (Netherlands) 35
+  - 荷兰 (Netherlands) 36
+  - 荷兰 (Netherlands) 37
+  - 荷兰 (Netherlands) 38
+  - 荷兰 (Netherlands) 39
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -394,5 +423,9 @@ proxy-groups:
   - 荷兰 (Netherlands) 33
   - 荷兰 (Netherlands) 34
   - 荷兰 (Netherlands) 35
+  - 荷兰 (Netherlands) 36
+  - 荷兰 (Netherlands) 37
+  - 荷兰 (Netherlands) 38
+  - 荷兰 (Netherlands) 39
 rules:
 - MATCH,PROXIES
