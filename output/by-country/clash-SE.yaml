@@ -25,20 +25,6 @@ proxies:
     path: /ws-direct-se3
     headers:
       Host: se3.mmgse.dynv6.net
-- name: SE 03
-  type: vless
-  server: connectdecoder.cleanfoodshop.org
-  port: 443
-  uuid: 49025515-989d-4d6d-88bf-d3a45b73df7c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: connectdecoder.cleanfoodshop.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: connectdecoder.cleanfoodshop.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +32,6 @@ proxy-groups:
   - AUTO
   - SE 01
   - SE 02
-  - SE 03
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,6 +39,5 @@ proxy-groups:
   proxies:
   - SE 01
   - SE 02
-  - SE 03
 rules:
 - MATCH,PROXIES
