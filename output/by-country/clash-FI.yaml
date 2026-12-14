@@ -4,31 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 俄罗斯 (Russia) 01
+- name: FI 01
   type: vless
-  server: 168.113.137.79
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
-  network: ws
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: ridge79.nookandladle.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 俄罗斯 (Russia) 01
+  - FI 01
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 俄罗斯 (Russia) 01
+  - FI 01
 rules:
 - MATCH,PROXIES

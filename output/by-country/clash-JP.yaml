@@ -6,193 +6,106 @@ log-level: info
 proxies:
 - name: 日本 (Japan) 01
   type: ss
-  server: 8.216.11.25
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  server: jpa.123069.xyz
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
   udp: true
 - name: 日本 (Japan) 02
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: ''
 - name: 日本 (Japan) 03
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 168.138.43.75
-- name: 日本 (Japan) 04
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: none
-- name: 日本 (Japan) 05
-  type: ss
-  server: 8.216.10.204
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 06
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 日本 (Japan) 07
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: ''
-- name: 日本 (Japan) 08
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: ''
-- name: 日本 (Japan) 09
-  type: ss
-  server: 8.216.9.42
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 10
-  type: ss
-  server: 8.216.14.14
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 11
-  type: ss
-  server: 47.245.54.15
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 12
-  type: ss
-  server: 8.216.18.170
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 13
   type: ss
   server: 8.216.9.190
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本 (Japan) 14
+- name: 日本 (Japan) 04
   type: ss
-  server: 8.216.9.151
+  server: 168.138.205.100
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 日本 (Japan) 05
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: ''
+- name: 日本 (Japan) 06
+  type: ss
+  server: 8.211.128.146
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本 (Japan) 15
-  type: ss
-  server: 47.74.0.207
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 16
+- name: 日本 (Japan) 07
   type: ss
   server: 8.216.9.41
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本 (Japan) 17
+- name: 日本 (Japan) 08
   type: ss
-  server: 47.74.27.11
+  server: 8.216.15.30
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本 (Japan) 18
+- name: 日本 (Japan) 09
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: ''
+- name: 日本 (Japan) 10
   type: ss
-  server: 47.91.31.150
+  server: 8.209.196.11
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本 (Japan) 19
-  type: ss
-  server: 8.216.18.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+- name: 日本 (Japan) 11
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 日本 (Japan) 20
-  type: ss
-  server: 8.209.221.90
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 21
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 日本 (Japan) 12
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -206,146 +119,29 @@ proxies:
   ws-opts:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: ''
-- name: 日本 (Japan) 22
+      Host: 161.33.20.255
+- name: 日本 (Japan) 13
   type: ss
-  server: 8.216.18.139
+  server: 8.209.198.176
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本 (Japan) 23
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: ''
-- name: 日本 (Japan) 24
+- name: 日本 (Japan) 14
   type: ss
-  server: 8.209.197.190
-  port: 5555
+  server: 84.247.155.196
+  port: 443
   cipher: aes-256-gcm
-  password: '123456'
+  password: 3eOFeNssde7PYYMv
   udp: true
-- name: 日本 (Japan) 25
-  type: vless
-  server: 168.110.21.56
-  port: 18457
-  uuid: 6b486cc9-9f5a-43cf-a707-798a25845e19
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 日本 (Japan) 26
-  type: ss
-  server: 47.74.17.125
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 27
+- name: 日本 (Japan) 15
   type: ss
   server: 8.216.8.0
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本 (Japan) 28
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 168.138.43.75
-- name: 日本 (Japan) 29
-  type: ss
-  server: 8.216.14.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 30
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 日本 (Japan) 31
-  type: ss
-  server: 8.216.5.230
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 32
-  type: ss
-  server: 47.91.18.202
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 33
-  type: ss
-  server: 47.245.32.129
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 34
-  type: ss
-  server: 8.216.6.223
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 35
-  type: ss
-  server: 47.74.40.243
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 36
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 日本 (Japan) 37
+- name: 日本 (Japan) 16
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -360,46 +156,11 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-- name: 日本 (Japan) 38
-  type: ss
-  server: 47.91.29.60
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 39
-  type: ss
-  server: 8.216.8.176
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 40
-  type: ss
-  server: jpa.123069.xyz
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- name: 日本 (Japan) 41
-  type: ss
-  server: 8.216.17.19
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 42
-  type: ss
-  server: 8.209.249.205
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 43
+- name: 日本 (Japan) 17
   type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
   alterId: 0
   cipher: auto
   udp: true
@@ -407,38 +168,9 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /cctv13.m3u8
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: ''
-- name: 日本 (Japan) 44
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: jp01.a0a.xyz
-- name: 日本 (Japan) 45
-  type: ss
-  server: 47.91.16.50
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本 (Japan) 46
-  type: ss
-  server: 8.216.16.102
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
+      Host: 161.33.20.255
 proxy-groups:
 - name: PROXIES
   type: select
@@ -461,35 +193,6 @@ proxy-groups:
   - 日本 (Japan) 15
   - 日本 (Japan) 16
   - 日本 (Japan) 17
-  - 日本 (Japan) 18
-  - 日本 (Japan) 19
-  - 日本 (Japan) 20
-  - 日本 (Japan) 21
-  - 日本 (Japan) 22
-  - 日本 (Japan) 23
-  - 日本 (Japan) 24
-  - 日本 (Japan) 25
-  - 日本 (Japan) 26
-  - 日本 (Japan) 27
-  - 日本 (Japan) 28
-  - 日本 (Japan) 29
-  - 日本 (Japan) 30
-  - 日本 (Japan) 31
-  - 日本 (Japan) 32
-  - 日本 (Japan) 33
-  - 日本 (Japan) 34
-  - 日本 (Japan) 35
-  - 日本 (Japan) 36
-  - 日本 (Japan) 37
-  - 日本 (Japan) 38
-  - 日本 (Japan) 39
-  - 日本 (Japan) 40
-  - 日本 (Japan) 41
-  - 日本 (Japan) 42
-  - 日本 (Japan) 43
-  - 日本 (Japan) 44
-  - 日本 (Japan) 45
-  - 日本 (Japan) 46
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -512,34 +215,5 @@ proxy-groups:
   - 日本 (Japan) 15
   - 日本 (Japan) 16
   - 日本 (Japan) 17
-  - 日本 (Japan) 18
-  - 日本 (Japan) 19
-  - 日本 (Japan) 20
-  - 日本 (Japan) 21
-  - 日本 (Japan) 22
-  - 日本 (Japan) 23
-  - 日本 (Japan) 24
-  - 日本 (Japan) 25
-  - 日本 (Japan) 26
-  - 日本 (Japan) 27
-  - 日本 (Japan) 28
-  - 日本 (Japan) 29
-  - 日本 (Japan) 30
-  - 日本 (Japan) 31
-  - 日本 (Japan) 32
-  - 日本 (Japan) 33
-  - 日本 (Japan) 34
-  - 日本 (Japan) 35
-  - 日本 (Japan) 36
-  - 日本 (Japan) 37
-  - 日本 (Japan) 38
-  - 日本 (Japan) 39
-  - 日本 (Japan) 40
-  - 日本 (Japan) 41
-  - 日本 (Japan) 42
-  - 日本 (Japan) 43
-  - 日本 (Japan) 44
-  - 日本 (Japan) 45
-  - 日本 (Japan) 46
 rules:
 - MATCH,PROXIES
