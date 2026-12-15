@@ -4,29 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: PL 01
+- name: 中国香港 (Hong Kong) 01
   type: vless
-  server: 109.66.98.204
+  server: 210.0.244.253
   port: 443
-  uuid: 66a442a6-7ad5-4152-a946-310728902292
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: cc2DBdRHmoQWaND5HxZrvHIys81R2T3Jc_jJ6FIJBzA
-  servername: e82d71t.pl10.hopnode.icu
-  client-fingerprint: firefox
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - PL 01
+  - 中国香港 (Hong Kong) 01
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - PL 01
+  - 中国香港 (Hong Kong) 01
 rules:
 - MATCH,PROXIES
