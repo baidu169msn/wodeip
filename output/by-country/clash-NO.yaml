@@ -4,31 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 俄罗斯 (Russia) 01
-  type: vless
-  server: 185.86.147.204
-  port: 14443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+- name: NO 01
+  type: vmess
+  server: 82.40.51.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ras.rtkdvbr.cc
-  network: ws
-  ws-opts:
-    path: /euapws
-    headers:
-      Host: ras.rtkdvbr.cc
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 俄罗斯 (Russia) 01
+  - NO 01
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 俄罗斯 (Russia) 01
+  - NO 01
 rules:
 - MATCH,PROXIES

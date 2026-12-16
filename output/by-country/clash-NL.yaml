@@ -5,57 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 荷兰 (Netherlands) 01
-  type: ss
-  server: 82.38.31.66
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 02
-  type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 03
-  type: ss
-  server: leviko-nl2443.shopingggg.ir
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 04
-  type: ss
-  server: 82.38.31.49
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 05
-  type: ss
-  server: 82.38.31.35
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 06
-  type: vless
-  server: 89.105.208.118
-  port: 2083
-  uuid: 34cc7dc4-021d-4dc1-852a-a432c4c01750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: onecloudstream.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: 89.105.208.118
-- name: 荷兰 (Netherlands) 07
   type: vmess
-  server: 209.38.42.238
+  server: 217.217.212.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -63,8 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 荷兰 (Netherlands) 08
+  servername: xmfhlpy.com
+- name: 荷兰 (Netherlands) 02
   type: vmess
   server: 217.217.212.17
   port: 1270
@@ -75,14 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 荷兰 (Netherlands) 09
-  type: ss
-  server: 82.38.31.207
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 荷兰 (Netherlands) 10
+- name: 荷兰 (Netherlands) 03
   type: vmess
   server: 95.155.131.114
   port: 11371
@@ -93,14 +37,58 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 荷兰 (Netherlands) 11
+- name: 荷兰 (Netherlands) 04
+  type: vmess
+  server: 217.217.212.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 荷兰 (Netherlands) 05
+  type: vmess
+  server: 217.217.212.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 荷兰 (Netherlands) 06
   type: ss
-  server: leviko-nl4754.shopingggg.ir
+  server: 82.38.31.206
   port: 8080
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 荷兰 (Netherlands) 12
+- name: 荷兰 (Netherlands) 07
+  type: vmess
+  server: 147.90.31.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 荷兰 (Netherlands) 08
+  type: vmess
+  server: 95.155.131.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 荷兰 (Netherlands) 09
   type: vmess
   server: 188.166.81.135
   port: 1270
@@ -111,73 +99,66 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 荷兰 (Netherlands) 10
+  type: ss
+  server: 82.38.31.157
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 荷兰 (Netherlands) 11
+  type: ss
+  server: 82.38.31.48
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 荷兰 (Netherlands) 12
+  type: vless
+  server: 13.143.217.5
+  port: 443
+  uuid: d426873c-fe90-455b-ac01-b60ab08d6648
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: G2i-nsQgWiVf52tdCUV-G_VeuCJ3hggwDnTaEAgvg0Y
+  servername: nl.wavostudio.com
+  client-fingerprint: firefox
 - name: 荷兰 (Netherlands) 13
-  type: ss
-  server: 82.38.31.62
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 14
-  type: ss
-  server: 82.38.31.79
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 15
-  type: ss
-  server: 193.29.139.235
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 16
-  type: ss
-  server: 82.38.31.46
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 17
-  type: ss
-  server: leviko-nl1514.shopingggg.ir
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 18
-  type: ss
-  server: 82.38.31.162
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 荷兰 (Netherlands) 19
   type: vmess
-  server: 209.38.42.238
-  port: 1270
+  server: 95.155.131.114
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 荷兰 (Netherlands) 20
-  type: ss
-  server: 82.38.31.213
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  servername: ''
+- name: 荷兰 (Netherlands) 14
+  type: vmess
+  server: 147.90.31.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 荷兰 (Netherlands) 21
-  type: ss
-  server: 193.29.139.147
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 荷兰 (Netherlands) 15
+  type: vless
+  server: nl.wavostudio.com
+  port: 443
+  uuid: d426873c-fe90-455b-ac01-b60ab08d6648
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: G2i-nsQgWiVf52tdCUV-G_VeuCJ3hggwDnTaEAgvg0Y
+  servername: nl.wavostudio.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -198,12 +179,6 @@ proxy-groups:
   - 荷兰 (Netherlands) 13
   - 荷兰 (Netherlands) 14
   - 荷兰 (Netherlands) 15
-  - 荷兰 (Netherlands) 16
-  - 荷兰 (Netherlands) 17
-  - 荷兰 (Netherlands) 18
-  - 荷兰 (Netherlands) 19
-  - 荷兰 (Netherlands) 20
-  - 荷兰 (Netherlands) 21
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -224,11 +199,5 @@ proxy-groups:
   - 荷兰 (Netherlands) 13
   - 荷兰 (Netherlands) 14
   - 荷兰 (Netherlands) 15
-  - 荷兰 (Netherlands) 16
-  - 荷兰 (Netherlands) 17
-  - 荷兰 (Netherlands) 18
-  - 荷兰 (Netherlands) 19
-  - 荷兰 (Netherlands) 20
-  - 荷兰 (Netherlands) 21
 rules:
 - MATCH,PROXIES
