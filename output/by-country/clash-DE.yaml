@@ -5,29 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 德国 (Germany) 01
+  type: vmess
+  server: 82.153.62.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 德国 (Germany) 02
   type: ss
-  server: 82.153.62.136
+  server: 82.153.62.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 德国 (Germany) 02
-  type: ss
-  server: 54.247.253.56
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
 - name: 德国 (Germany) 03
   type: ss
-  server: 64.204.147.9
+  server: 82.153.62.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 德国 (Germany) 04
   type: ss
-  server: 151.242.31.162
+  server: 82.153.62.163
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

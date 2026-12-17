@@ -13,18 +13,8 @@ proxies:
   udp: true
 - name: 英国 (United Kingdom) 02
   type: vmess
-  server: onyxvpn.cv
-  port: 80
-  uuid: 6c912da8-ddb5-4031-98a9-01bc1d1bdce7
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 英国 (United Kingdom) 03
-  type: vmess
-  server: 158.173.134.208
-  port: 1270
+  server: 87.82.61.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -32,16 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 英国 (United Kingdom) 04
-  type: vmess
-  server: onyxvpn.cv
-  port: 80
-  uuid: 6c912da8-ddb5-4031-98a9-01bc1d1bdce7
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,8 +29,6 @@ proxy-groups:
   - AUTO
   - 英国 (United Kingdom) 01
   - 英国 (United Kingdom) 02
-  - 英国 (United Kingdom) 03
-  - 英国 (United Kingdom) 04
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,7 +36,5 @@ proxy-groups:
   proxies:
   - 英国 (United Kingdom) 01
   - 英国 (United Kingdom) 02
-  - 英国 (United Kingdom) 03
-  - 英国 (United Kingdom) 04
 rules:
 - MATCH,PROXIES

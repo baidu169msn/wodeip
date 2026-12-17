@@ -38,12 +38,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: TH 04
-  type: ss
+  type: vmess
   server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: TH 05
   type: vmess
   server: 158.173.247.130
@@ -67,6 +71,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: TH 07
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TH 08
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -76,8 +87,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: TH 08
+  servername: ''
+- name: TH 09
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -101,6 +112,7 @@ proxy-groups:
   - TH 06
   - TH 07
   - TH 08
+  - TH 09
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,5 +126,6 @@ proxy-groups:
   - TH 06
   - TH 07
   - TH 08
+  - TH 09
 rules:
 - MATCH,PROXIES
