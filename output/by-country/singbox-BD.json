@@ -7,7 +7,14 @@
       "outbounds": [
         "auto",
         "BD 01",
-        "BD 02"
+        "BD 02",
+        "BD 03",
+        "BD 04",
+        "BD 05",
+        "BD 06",
+        "BD 07",
+        "BD 08",
+        "BD 09"
       ]
     },
     {
@@ -15,7 +22,14 @@
       "tag": "auto",
       "outbounds": [
         "BD 01",
-        "BD 02"
+        "BD 02",
+        "BD 03",
+        "BD 04",
+        "BD 05",
+        "BD 06",
+        "BD 07",
+        "BD 08",
+        "BD 09"
       ],
       "url": "https://www.google.com/generate_204"
     },
