@@ -5,15 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: BE 01
-  type: ss
-  server: 82.152.192.154
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: BE 02
   type: vmess
-  server: 82.152.192.64
+  server: 82.152.192.183
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -22,27 +15,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: BE 03
-  type: ss
-  server: 188.191.111.49
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: BE 02
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: BE 04
-  type: ss
-  server: 82.152.192.250
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: BE 05
-  type: ss
-  server: 82.152.192.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -50,9 +33,6 @@ proxy-groups:
   - AUTO
   - BE 01
   - BE 02
-  - BE 03
-  - BE 04
-  - BE 05
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -60,8 +40,5 @@ proxy-groups:
   proxies:
   - BE 01
   - BE 02
-  - BE 03
-  - BE 04
-  - BE 05
 rules:
 - MATCH,PROXIES

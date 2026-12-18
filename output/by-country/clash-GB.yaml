@@ -5,23 +5,53 @@ mode: rule
 log-level: info
 proxies:
 - name: 英国 (United Kingdom) 01
+  type: vmess
+  server: onyxvpn.cv
+  port: 80
+  uuid: 6c912da8-ddb5-4031-98a9-01bc1d1bdce7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 英国 (United Kingdom) 02
   type: ss
-  server: 87.82.61.36
+  server: 38.114.120.100
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 英国 (United Kingdom) 02
+- name: 英国 (United Kingdom) 03
   type: vmess
-  server: 87.82.61.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 212.74.39.66
+  port: 80
+  uuid: 6c912da8-ddb5-4031-98a9-01bc1d1bdce7
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+- name: 英国 (United Kingdom) 04
+  type: ss
+  server: 172.99.190.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 英国 (United Kingdom) 05
+  type: ss
+  server: 172.99.190.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 英国 (United Kingdom) 06
+  type: ss
+  server: 149.7.16.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +59,10 @@ proxy-groups:
   - AUTO
   - 英国 (United Kingdom) 01
   - 英国 (United Kingdom) 02
+  - 英国 (United Kingdom) 03
+  - 英国 (United Kingdom) 04
+  - 英国 (United Kingdom) 05
+  - 英国 (United Kingdom) 06
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +70,9 @@ proxy-groups:
   proxies:
   - 英国 (United Kingdom) 01
   - 英国 (United Kingdom) 02
+  - 英国 (United Kingdom) 03
+  - 英国 (United Kingdom) 04
+  - 英国 (United Kingdom) 05
+  - 英国 (United Kingdom) 06
 rules:
 - MATCH,PROXIES
