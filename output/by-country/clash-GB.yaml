@@ -16,17 +16,27 @@ proxies:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 英国 (United Kingdom) 02
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 英国 (United Kingdom) 01
+  - 英国 (United Kingdom) 02
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 英国 (United Kingdom) 01
+  - 英国 (United Kingdom) 02
 rules:
 - MATCH,PROXIES
