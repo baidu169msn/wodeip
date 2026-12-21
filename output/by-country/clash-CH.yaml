@@ -6,21 +6,7 @@ log-level: info
 proxies:
 - name: CH 01
   type: ss
-  server: 79.127.184.116
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: CH 02
-  type: ss
-  server: 178.94.213.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: CH 03
-  type: ss
-  server: 186.190.215.177
+  server: 79.127.184.110
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -31,15 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - CH 01
-  - CH 02
-  - CH 03
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - CH 01
-  - CH 02
-  - CH 03
 rules:
 - MATCH,PROXIES
