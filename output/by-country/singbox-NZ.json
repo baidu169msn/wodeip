@@ -6,20 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "NZ 01",
-        "NZ 02",
-        "NZ 03",
-        "NZ 04"
+        "NZ 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "NZ 01",
-        "NZ 02",
-        "NZ 03",
-        "NZ 04"
+        "NZ 01"
       ],
       "url": "https://www.google.com/generate_204"
     },
