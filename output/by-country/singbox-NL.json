@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "BE 01"
+        "荷兰 (Netherlands) 01",
+        "荷兰 (Netherlands) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "BE 01"
+        "荷兰 (Netherlands) 01",
+        "荷兰 (Netherlands) 02"
       ],
       "url": "https://www.google.com/generate_204"
     },
