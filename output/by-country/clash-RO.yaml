@@ -4,10 +4,10 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 意大利 (Italy) 01
+- name: RO 01
   type: ss
-  server: 202.50.253.144
-  port: 2999
+  server: 172.111.130.18
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
@@ -16,12 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 意大利 (Italy) 01
+  - RO 01
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 意大利 (Italy) 01
+  - RO 01
 rules:
 - MATCH,PROXIES
