@@ -7,7 +7,10 @@
       "outbounds": [
         "auto",
         "KH 01",
-        "KH 02"
+        "KH 02",
+        "KH 03",
+        "KH 04",
+        "KH 05"
       ]
     },
     {
@@ -15,7 +18,10 @@
       "tag": "auto",
       "outbounds": [
         "KH 01",
-        "KH 02"
+        "KH 02",
+        "KH 03",
+        "KH 04",
+        "KH 05"
       ],
       "url": "https://www.google.com/generate_204"
     },

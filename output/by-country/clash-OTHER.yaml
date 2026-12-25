@@ -6,7 +6,63 @@ log-level: info
 proxies:
 - name: 其他地区 (Other) 01
   type: vless
-  server: 104.18.40.199
+  server: cmcc.877774.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 其他地区 (Other) 02
+  type: vless
+  server: 172.64.152.138
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 其他地区 (Other) 03
+  type: vless
+  server: cloudflare-ip.mofashi.ltd
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 其他地区 (Other) 04
+  type: vless
+  server: 104.18.99.69
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 其他地区 (Other) 05
+  type: vless
+  server: 104.25.240.209
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -24,11 +80,19 @@ proxy-groups:
   proxies:
   - AUTO
   - 其他地区 (Other) 01
+  - 其他地区 (Other) 02
+  - 其他地区 (Other) 03
+  - 其他地区 (Other) 04
+  - 其他地区 (Other) 05
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 其他地区 (Other) 01
+  - 其他地区 (Other) 02
+  - 其他地区 (Other) 03
+  - 其他地区 (Other) 04
+  - 其他地区 (Other) 05
 rules:
 - MATCH,PROXIES
