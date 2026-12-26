@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 其他地区 (Other) 01
   type: vless
-  server: 172.67.67.89
+  server: 104.16.180.112
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,18 +20,18 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 其他地区 (Other) 02
   type: vless
-  server: 104.21.0.1
+  server: www.garmin.com
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
