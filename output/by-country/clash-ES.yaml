@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 西班牙 (Spain) 01
   type: ss
-  server: 151.247.78.36
+  server: 93.177.115.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
