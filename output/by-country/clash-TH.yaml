@@ -16,18 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: TH 02
-  type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: TH 03
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -38,18 +26,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: TH 04
-  type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,8 +33,6 @@ proxy-groups:
   - AUTO
   - TH 01
   - TH 02
-  - TH 03
-  - TH 04
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,7 +40,5 @@ proxy-groups:
   proxies:
   - TH 01
   - TH 02
-  - TH 03
-  - TH 04
 rules:
 - MATCH,PROXIES
